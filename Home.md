@@ -1,0 +1,1 @@
+This Star Trek website is an ongoing personal project of mine. It is a pretty simple layout with reusable components. It's design is responsive with a couple of little bugs here and there. If you find some bugs, please feel welcome to let me know about them or submit a pull request. 
